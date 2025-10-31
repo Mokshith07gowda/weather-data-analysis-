@@ -1,0 +1,16 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+
+# Keep the output folder but ignore temporary analysis files
+output/*
+!output/weather_report.txt
+!output/temperature_plot.png
