@@ -10,7 +10,11 @@ __pycache__/
 # Temporary files
 *.tmp
 
+# Large data files (too big for GitHub)
+data/weather_data.csv
+
 # Keep the output folder but ignore temporary analysis files
 output/*
 !output/weather_report.txt
 !output/temperature_plot.png
+!output/weather_visualization.png

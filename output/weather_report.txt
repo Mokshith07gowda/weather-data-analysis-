@@ -1,41 +1,41 @@
-Weather Data Analysis Report
+Weather Data Analysis Report (from MongoDB)
 ====================================================================================================
 
 1. Top Weather Records (Sorted by Temperature)
 ----------------------------------------------------------------------------------------------------
 
-+----Date----+----City----+-Temp(°C)-+-Humid(%)-+-Press(hPa)-+-Wind(m/s)--+--Rain(mm)--+
-|    Date    |    City    |   Temp   | Humidity |  Pressure  |    Wind    |    Rain    |
-+----Date----+----City----+-Temp(°C)-+-Humid(%)-+-Press(hPa)-+-Wind(m/s)--+--Rain(mm)--+
-| 2024-06-15 |   Jaipur   |   39.8   |   42.0   |   1012.3   |    17.5    |    0.0     |
-| 2024-06-15 |   Delhi    |   38.2   |   55.0   |   1010.2   |    15.3    |    0.0     |
-| 2024-06-15 |  Lucknow   |   37.5   |   58.0   |   1011.8   |    13.5    |    2.5     |
-| 2024-06-15 | Ahmedabad  |   36.5   |   48.0   |   1011.5   |    16.2    |    0.0     |
-| 2024-06-15 |  Chennai   |   34.8   |   75.0   |   1008.9   |    16.8    |    12.3    |
-| 2024-06-15 |  Kolkata   |   33.2   |   80.0   |   1009.5   |    14.2    |    28.5    |
-| 2024-06-15 | Hyderabad  |   32.8   |   65.0   |   1010.1   |    13.8    |    5.2     |
-| 2024-06-15 |   Mumbai   |   32.5   |   82.0   |   1008.5   |    18.5    |    45.2    |
-| 2024-10-10 |  Chennai   |   32.5   |   70.0   |   1010.2   |    15.8    |    8.5     |
-| 2024-07-20 |   Delhi    |   32.5   |   78.0   |   1008.5   |    12.8    |    35.2    |
-+----Date----+----City----+-Temp(°C)-+-Humid(%)-+-Press(hPa)-+-Wind(m/s)--+--Rain(mm)--+
++----Date----+-----City------+-Temp(°C)-+-Humid(%)-+-Wind(km/h)-+--Rain(mm)--+
+|    Date    |     City      |   Temp   | Humidity |    Wind    |    Rain    |
++----Date----+-----City------+-Temp(°C)-+-Humid(%)-+-Wind(km/h)-+--Rain(mm)--+
+| 2024-05-16 |   New York    |   40.0   |   35.4   |    21.0    |    6.6     |
+| 2024-01-29 |   San Diego   |   40.0   |   75.6   |    17.3    |    3.2     |
+| 2024-04-14 |   San Diego   |   40.0   |   58.5   |    20.8    |    6.4     |
+| 2024-05-16 | Philadelphia  |   40.0   |   32.1   |    20.2    |    6.7     |
+| 2024-04-25 |  Los Angeles  |   40.0   |   36.7   |    20.2    |    0.2     |
+| 2024-01-04 | Philadelphia  |   40.0   |   42.6   |    19.6    |    1.0     |
+| 2024-03-02 |   San Jose    |   40.0   |   45.3   |    4.6     |    8.2     |
+| 2024-03-11 |  Los Angeles  |   40.0   |   77.3   |    10.2    |    7.6     |
+| 2024-05-04 | Philadelphia  |   40.0   |   50.6   |    11.8    |    7.1     |
+| 2024-03-22 |   New York    |   40.0   |   70.3   |    19.1    |    0.8     |
++----Date----+-----City------+-Temp(°C)-+-Humid(%)-+-Wind(km/h)-+--Rain(mm)--+
 
 2. City-wise Weather Summary
 ----------------------------------------------------------------------------------------------------
 
-+-----City------+-Avg Temp-+-Min Temp-+-Max Temp-+-Avg Hum--+Avg Press-+-Avg Wind-+Total Rain+
-|     City      |  Avg °C  |  Min °C  |  Max °C  | Humid %  |Press hPa | Wind m/s | Rain mm  |
-+-----City------+-Avg Temp-+-Min Temp-+-Max Temp-+-Avg Hum--+Avg Press-+-Avg Wind-+Total Rain+
-|   Ahmedabad   |   26.7   |   20.2   |   36.5   |   59.7   |  1012.8  |   12.9   |   28.5   |
-|   Bangalore   |   24.9   |   22.2   |   28.5   |   67.8   |  1009.7  |   8.6    |   58.0   |
-|    Chennai    |   31.1   |   28.9   |   34.8   |   77.3   |  1010.1  |   15.7   |   93.1   |
-|     Delhi     |   24.2   |   14.5   |   38.2   |   67.2   |  1013.1  |   10.5   |   35.2   |
-|   Hyderabad   |   27.5   |   24.1   |   32.8   |   63.0   |  1011.0  |   9.6    |   37.7   |
-|    Jaipur     |   24.8   |   15.8   |   39.8   |   61.7   |  1014.0  |   11.4   |   42.3   |
-|    Kolkata    |   27.4   |   22.8   |   33.2   |   75.7   |  1011.5  |   12.2   |  127.4   |
-|    Lucknow    |   23.6   |   14.2   |   37.5   |   68.7   |  1013.3  |   9.5    |   41.0   |
-|    Mumbai     |   30.0   |   27.8   |   32.5   |   78.0   |  1010.3  |   15.5   |  178.4   |
-|     Pune      |   25.0   |   20.8   |   30.5   |   62.3   |  1011.8  |   11.7   |   71.6   |
-+-----City------+-Avg Temp-+-Min Temp-+-Max Temp-+-Avg Hum--+Avg Press-+-Avg Wind-+Total Rain+
++-----City------+-Avg Temp-+-Min Temp-+-Max Temp-+-Avg Hum--+-Avg Wind-+Total Rain+
+|     City      |  Avg °C  |  Min °C  |  Max °C  | Humid %  |Wind km/h | Rain mm  |
++-----City------+-Avg Temp-+-Min Temp-+-Max Temp-+-Avg Hum--+-Avg Wind-+Total Rain+
+|    Chicago    |   15.0   |  -10.0   |   40.0   |   60.1   |   15.0   | 501136.9 |
+|    Dallas     |   15.0   |  -10.0   |   40.0   |   60.0   |   15.0   | 499430.9 |
+|    Houston    |   14.9   |  -10.0   |   40.0   |   60.0   |   15.0   | 500155.5 |
+|  Los Angeles  |   15.1   |  -10.0   |   40.0   |   60.1   |   15.0   | 500058.8 |
+|   New York    |   15.0   |  -10.0   |   40.0   |   60.0   |   15.0   | 499165.8 |
+| Philadelphia  |   15.0   |  -10.0   |   40.0   |   60.0   |   15.0   | 501467.1 |
+|    Phoenix    |   12.8   |  -20.0   |   40.0   |   60.0   |   15.0   | 610020.8 |
+|  San Antonio  |   15.0   |  -10.0   |   40.0   |   59.9   |   15.0   | 500618.8 |
+|   San Diego   |   14.9   |  -10.0   |   40.0   |   60.1   |   15.0   | 499527.8 |
+|   San Jose    |   15.0   |  -10.0   |   40.0   |   60.0   |   15.0   | 498056.6 |
++-----City------+-Avg Temp-+-Min Temp-+-Max Temp-+-Avg Hum--+-Avg Wind-+Total Rain+
 
 3. Overall Weather Statistics
 ----------------------------------------------------------------------------------------------------
@@ -43,9 +43,8 @@ Weather Data Analysis Report
 +-------Metric-------+--Average---+----Min-----+----Max-----+--Std Dev---+
 |       Metric       |  Average   |    Min     |    Max     |  Std Dev   |
 +-------Metric-------+--Average---+----Min-----+----Max-----+--Std Dev---+
-|  Temperature (°C)  |   26.52    |   14.20    |   39.80    |    6.37    |
-|    Humidity (%)    |   68.13    |   42.00    |   88.00    |    9.46    |
-|   Pressure (hPa)   |  1011.75   |  1006.20   |  1016.50   |    2.50    |
-|  Wind Speed (m/s)  |   11.77    |    6.50    |   22.50    |    3.38    |
-| Precipitation (mm) |   11.89    |    0.00    |   125.50   |   24.74    |
+|  Temperature (°C)  |   14.78    |   -19.97   |   40.00    |   14.48    |
+|    Humidity (%)    |   60.02    |   30.00    |   90.00    |   17.32    |
+| Wind Speed (km/h)  |   15.00    |    0.00    |   30.00    |    8.66    |
+| Precipitation (mm) |    5.11    |    0.00    |   14.97    |    2.95    |
 +-------Metric-------+--Average---+----Min-----+----Max-----+--Std Dev---+
